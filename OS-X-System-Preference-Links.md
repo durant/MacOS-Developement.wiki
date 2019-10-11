@@ -1,5 +1,5 @@
 [OS X System Preference Links](https://macosxautomation.com/system-prefs-links.html)
-# OS X System Preference Links
+
 Provided for the pursposes of creating interactive HTML-based documentation, the following is a list of the supported links for revealing specific panes and anchors in the OS X System Preferences application. Note that not all system preferences are accessible using this method.
 
 ### Accessibility Preference Pane
