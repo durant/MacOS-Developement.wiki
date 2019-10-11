@@ -1,6 +1,7 @@
 Provided for the pursposes of creating interactive HTML-based documentation, the following is a list of the supported links for revealing specific panes and anchors in the OS X System Preferences application. Note that not all system preferences are accessible using this method.
 
 Accessibility Preference Pane
+
 Main	x-apple.systempreferences:com.apple.preference.universalaccess
 Display	x-apple.systempreferences:com.apple.preference.universalaccess?Seeing_Display
 Zoom	x-apple.systempreferences:com.apple.preference.universalaccess?Seeing_Zoom
